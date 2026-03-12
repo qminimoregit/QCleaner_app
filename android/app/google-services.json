@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "715024502685",
+    "project_id": "qcleaner-89957",
+    "storage_bucket": "qcleaner-89957.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715024502685:android:f79f373153f08363d86974",
+        "android_client_info": {
+          "package_name": "com.qminimore.cleaner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKwqvtKa5kV4hGFaODDZaFYInNLlBpmjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
